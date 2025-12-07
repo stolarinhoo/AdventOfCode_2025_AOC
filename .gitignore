@@ -1,0 +1,9 @@
+﻿bin/
+obj/
+/packages/
+riderModule.iml
+/_ReSharper.Caches/
+/.idea
+*/input_01.txt
+*/input_*
+AdventOfCode_2024_AOC.sln.DotSettings.user
